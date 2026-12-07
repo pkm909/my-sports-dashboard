@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:25:18.687Z",
+  "updatedAt": "2026-12-07T10:16:19.699Z",
   "leagues": [
     {
       "league": "MLB",
@@ -58,9 +58,9 @@
           "abbr": "SJ",
           "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
           "record": "13-17-3",
-          "rank": 3,
+          "rank": 5,
           "points": "29",
-          "gb": "15",
+          "gb": "17",
           "streak": "L1",
           "leaders": []
         }
