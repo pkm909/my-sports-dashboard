@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:48:53.648Z",
+  "updatedAt": "2026-12-21T08:24:27.741Z",
   "leagues": [
     {
       "league": "MLB",
@@ -60,7 +60,7 @@
           "record": "18-18-3",
           "rank": 3,
           "points": "39",
-          "gb": "17",
+          "gb": "19",
           "streak": "W4",
           "leaders": []
         }
