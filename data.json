@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:46:36.772Z",
+  "updatedAt": "2026-12-27T06:51:11.540Z",
   "leagues": [
     {
       "league": "MLB",
@@ -57,11 +57,11 @@
           "name": "San Jose Sharks",
           "abbr": "SJ",
           "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
-          "record": "19-18-3",
+          "record": "20-18-3",
           "rank": 3,
-          "points": "41",
-          "gb": "17",
-          "streak": "W5",
+          "points": "43",
+          "gb": "15",
+          "streak": "W6",
           "leaders": []
         }
       ]
