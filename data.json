@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:15:31.366Z",
+  "updatedAt": "2027-01-01T11:38:50.631Z",
   "leagues": [
     {
       "league": "MLB",
@@ -75,9 +75,9 @@
           "name": "San Jose Earthquakes",
           "abbr": "SJ",
           "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/191.png",
-          "record": "14-10-10",
+          "record": "0-0-0",
           "rank": 5,
-          "points": "52",
+          "points": "0",
           "leaders": []
         }
       ]
